@@ -5,6 +5,19 @@
 End-to-end PySpark analytics on **554,370 real Formula 1 laps (2018 – 2026)**: data-quality audit, cleaning and
 outlier handling, 10 business questions, K-Means clustering (MLlib) and an interactive Streamlit dashboard.
 
+**Supervised by:** Dr. Ahmed Said · Selected as **Best Project** in the Big Data course.
+
+## Demo
+![Dashboard overview](docs/dashboard_overview.jpg)
+
+| 3D intro (Three.js) | Decision Advisor: recommendations for 5 roles |
+|---|---|
+| ![3D intro](docs/intro_3d.jpg) | ![Decision Advisor](docs/decision_advisor.jpg) |
+
+Poster (A1): [docs/F1_Lap_Intelligence_Poster_A1.pdf](docs/F1_Lap_Intelligence_Poster_A1.pdf)
+
+<img src="docs/poster.jpg" alt="Project poster" width="420">
+
 ## Dataset
 | | |
 |---|---|
@@ -30,7 +43,7 @@ to `2020-emilia-romagna-practice-1` so that every session key follows the same p
 ## Project files
 | File | What it is |
 |---|---|
-| `analysis.ipynb` | the analysis: A dataset & EDA · B preprocessing · C 10 business questions · E insights · Bonus K-Means |
+| `notebook.ipynb` | the analysis: A dataset & EDA · B preprocessing · C 10 business questions · E insights · Bonus K-Means |
 | `dashboard.py` | Streamlit dashboard (8 pages, filters in the sidebar) |
 | `src/f1lab/pipeline.py` | the notebook's cleaning and feature steps as functions, used by the dashboard |
 | `assets/` | dashboard intro (3D, Three.js — MIT licence), sound and animation layer |
@@ -51,7 +64,7 @@ py -3.12 -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt
 ```
 
-**Notebook:** open `analysis.ipynb` in VS Code or Jupyter, select the `.venv` kernel and *Run All* (≈ 5 min).
+**Notebook:** open `notebook.ipynb` in VS Code or Jupyter, select the `.venv` kernel and *Run All* (≈ 5 min).
 Run it before opening the dashboard's Driver DNA page, which shows the clustering results it saves.
 
 **Dashboard:** double-click `run_dashboard.bat` (Windows) — it sets Java and Python and opens
