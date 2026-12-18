@@ -18,6 +18,7 @@ Stages
 from __future__ import annotations
 
 import os
+import sys
 import shutil
 from pathlib import Path
 
@@ -80,13 +81,34 @@ COMPOUND_COLORS = {"SOFT": "#FF3333", "MEDIUM": "#FFD12E", "HARD": "#F0F0EC",
 # --------------------------------------------------------------------------- #
 # Spark session & IO
 # --------------------------------------------------------------------------- #
+def _default_driver_memory() -> str:
+    """4g on a laptop; on a small Linux server (e.g. Streamlit Community Cloud) stay well inside
+    the container's memory limit so the app is not killed."""
+    limits = []
+    for f in ("/sys/fs/cgroup/memory.max", "/sys/fs/cgroup/memory/memory.limit_in_bytes"):
+        try:
+            v = open(f).read().strip()
+            if v.isdigit():
+                limits.append(int(v))
+        except OSError:
+            pass
+    try:
+        limits.append(os.sysconf("SC_PAGE_SIZE") * os.sysconf("SC_PHYS_PAGES"))
+    except (ValueError, OSError, AttributeError):
+        pass
+    if not limits:
+        return "4g"
+    mb = int(min(limits) * 0.40 / 2**20)
+    return "4g" if mb >= 4096 else f"{max(mb, 700)}m"
+
+
 def get_spark(app_name: str = "F1-Lap-Intelligence", shuffle_partitions: int = 8) -> SparkSession:
     """Local SparkSession tuned for a ~0.3-1M row dataset on a laptop."""
-    os.environ.setdefault("PYSPARK_PYTHON", "python")
+    os.environ.setdefault("PYSPARK_PYTHON", sys.executable)
     spark = (
         SparkSession.builder.appName(app_name)
         .master(os.environ.get("SPARK_MASTER", "local[*]"))
-        .config("spark.driver.memory", os.environ.get("SPARK_DRIVER_MEMORY", "4g"))
+        .config("spark.driver.memory", os.environ.get("SPARK_DRIVER_MEMORY", _default_driver_memory()))
         .config("spark.sql.shuffle.partitions", str(shuffle_partitions))
         .config("spark.sql.session.timeZone", "UTC")
         .config("spark.sql.adaptive.enabled", "true")
