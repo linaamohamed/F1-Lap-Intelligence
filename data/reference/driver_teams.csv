@@ -1,0 +1,205 @@
+season,driver,team,from_round,to_round
+2018,VET,Ferrari,0,99
+2018,HAM,Mercedes,0,99
+2018,RAI,Ferrari,0,99
+2018,RIC,Red Bull Racing,0,99
+2018,ALO,McLaren,0,99
+2018,VER,Red Bull Racing,0,99
+2018,HUL,Renault,0,99
+2018,BOT,Mercedes,0,99
+2018,VAN,McLaren,0,99
+2018,SAI,Renault,0,99
+2018,PER,Force India,0,99
+2018,OCO,Force India,0,99
+2018,LEC,Sauber,0,99
+2018,STR,Williams,0,99
+2018,HAR,Toro Rosso,0,99
+2018,GRO,Haas F1 Team,0,99
+2018,MAG,Haas F1 Team,0,99
+2018,GAS,Toro Rosso,0,99
+2018,ERI,Sauber,0,99
+2018,SIR,Williams,0,99
+2019,BOT,Mercedes,0,99
+2019,HAM,Mercedes,0,99
+2019,VER,Red Bull Racing,0,99
+2019,VET,Ferrari,0,99
+2019,LEC,Ferrari,0,99
+2019,MAG,Haas F1 Team,0,99
+2019,HUL,Renault,0,99
+2019,RAI,Alfa Romeo,0,99
+2019,STR,Racing Point,0,99
+2019,KVY,Toro Rosso,0,99
+2019,GAS,Red Bull Racing,0,12
+2019,NOR,McLaren,0,99
+2019,PER,Racing Point,0,99
+2019,ALB,Toro Rosso,0,12
+2019,GIO,Alfa Romeo,0,99
+2019,RUS,Williams,0,99
+2019,KUB,Williams,0,99
+2019,GRO,Haas F1 Team,0,99
+2019,RIC,Renault,0,99
+2019,SAI,McLaren,0,99
+2019,GAS,Toro Rosso,13,99
+2019,ALB,Red Bull Racing,13,99
+2020,BOT,Mercedes,0,99
+2020,LEC,Ferrari,0,99
+2020,NOR,McLaren,0,99
+2020,HAM,Mercedes,0,99
+2020,SAI,McLaren,0,99
+2020,PER,Racing Point,0,99
+2020,GAS,AlphaTauri,0,99
+2020,OCO,Renault,0,99
+2020,GIO,Alfa Romeo,0,99
+2020,VET,Ferrari,0,99
+2020,LAT,Williams,0,99
+2020,KVY,AlphaTauri,0,99
+2020,ALB,Red Bull Racing,0,99
+2020,RAI,Alfa Romeo,0,99
+2020,RUS,Williams,0,15
+2020,GRO,Haas F1 Team,0,15
+2020,MAG,Haas F1 Team,0,99
+2020,STR,Racing Point,0,99
+2020,RIC,Renault,0,99
+2020,VER,Red Bull Racing,0,99
+2020,HUL,Racing Point,4,11
+2020,RUS,Mercedes,16,16
+2020,AIT,Williams,16,16
+2020,FIT,Haas F1 Team,16,99
+2020,RUS,Williams,17,99
+2021,HAM,Mercedes,0,99
+2021,VER,Red Bull Racing,0,99
+2021,BOT,Mercedes,0,99
+2021,NOR,McLaren,0,99
+2021,PER,Red Bull Racing,0,99
+2021,LEC,Ferrari,0,99
+2021,RIC,McLaren,0,99
+2021,SAI,Ferrari,0,99
+2021,TSU,AlphaTauri,0,99
+2021,STR,Aston Martin,0,99
+2021,RAI,Alfa Romeo,0,99
+2021,GIO,Alfa Romeo,0,99
+2021,OCO,Alpine,0,99
+2021,RUS,Williams,0,99
+2021,VET,Aston Martin,0,99
+2021,MSC,Haas F1 Team,0,99
+2021,GAS,AlphaTauri,0,99
+2021,LAT,Williams,0,99
+2021,ALO,Alpine,0,99
+2021,MAZ,Haas F1 Team,0,99
+2021,KUB,Alfa Romeo,13,14
+2022,LEC,Ferrari,0,99
+2022,SAI,Ferrari,0,99
+2022,HAM,Mercedes,0,99
+2022,RUS,Mercedes,0,99
+2022,MAG,Haas F1 Team,0,99
+2022,BOT,Alfa Romeo,0,99
+2022,OCO,Alpine,0,99
+2022,TSU,AlphaTauri,0,99
+2022,ALO,Alpine,0,99
+2022,ZHO,Alfa Romeo,0,99
+2022,MSC,Haas F1 Team,0,99
+2022,STR,Aston Martin,0,99
+2022,ALB,Williams,0,99
+2022,RIC,McLaren,0,99
+2022,NOR,McLaren,0,99
+2022,LAT,Williams,0,99
+2022,HUL,Aston Martin,0,2
+2022,PER,Red Bull Racing,0,99
+2022,VER,Red Bull Racing,0,99
+2022,GAS,AlphaTauri,0,99
+2022,VET,Aston Martin,3,99
+2022,DEV,Williams,16,16
+2023,VER,Red Bull Racing,0,99
+2023,PER,Red Bull Racing,0,99
+2023,LEC,Ferrari,0,99
+2023,SAI,Ferrari,0,99
+2023,HAM,Mercedes,0,99
+2023,RUS,Mercedes,0,99
+2023,NOR,McLaren,0,99
+2023,PIA,McLaren,0,99
+2023,ALO,Aston Martin,0,99
+2023,STR,Aston Martin,0,99
+2023,GAS,Alpine,0,99
+2023,OCO,Alpine,0,99
+2023,ALB,Williams,0,99
+2023,SAR,Williams,0,99
+2023,TSU,AlphaTauri,0,99
+2023,BOT,Alfa Romeo,0,99
+2023,ZHO,Alfa Romeo,0,99
+2023,MAG,Haas F1 Team,0,99
+2023,HUL,Haas F1 Team,0,99
+2023,DEV,AlphaTauri,0,10
+2023,RIC,AlphaTauri,11,13
+2023,LAW,AlphaTauri,13,17
+2023,RIC,AlphaTauri,18,22
+2024,VER,Red Bull Racing,0,99
+2024,PER,Red Bull Racing,0,99
+2024,LEC,Ferrari,0,99
+2024,SAI,Ferrari,0,99
+2024,HAM,Mercedes,0,99
+2024,RUS,Mercedes,0,99
+2024,NOR,McLaren,0,99
+2024,PIA,McLaren,0,99
+2024,ALO,Aston Martin,0,99
+2024,STR,Aston Martin,0,99
+2024,GAS,Alpine,0,99
+2024,OCO,Alpine,0,99
+2024,ALB,Williams,0,99
+2024,TSU,RB,0,99
+2024,BOT,Kick Sauber,0,99
+2024,ZHO,Kick Sauber,0,99
+2024,MAG,Haas F1 Team,0,99
+2024,HUL,Haas F1 Team,0,99
+2024,SAR,Williams,0,15
+2024,RIC,RB,0,18
+2024,BEA,Ferrari,2,2
+2024,COL,Williams,16,24
+2024,BEA,Haas F1 Team,17,17
+2024,LAW,RB,19,24
+2024,BEA,Haas F1 Team,21,21
+2024,DOO,Alpine,24,24
+2025,VER,Red Bull Racing,0,99
+2025,LEC,Ferrari,0,99
+2025,HAM,Ferrari,0,99
+2025,RUS,Mercedes,0,99
+2025,ANT,Mercedes,0,99
+2025,NOR,McLaren,0,99
+2025,PIA,McLaren,0,99
+2025,ALO,Aston Martin,0,99
+2025,STR,Aston Martin,0,99
+2025,GAS,Alpine,0,99
+2025,ALB,Williams,0,99
+2025,SAI,Williams,0,99
+2025,HAD,Racing Bulls,0,99
+2025,HUL,Kick Sauber,0,99
+2025,BOR,Kick Sauber,0,99
+2025,OCO,Haas F1 Team,0,99
+2025,BEA,Haas F1 Team,0,99
+2025,LAW,Red Bull Racing,0,2
+2025,TSU,Racing Bulls,0,2
+2025,DOO,Alpine,0,6
+2025,LAW,Racing Bulls,3,24
+2025,TSU,Red Bull Racing,3,24
+2025,COL,Alpine,7,24
+2026,VER,Red Bull Racing,0,99
+2026,HAD,Red Bull Racing,0,99
+2026,LEC,Ferrari,0,99
+2026,HAM,Ferrari,0,99
+2026,RUS,Mercedes,0,99
+2026,ANT,Mercedes,0,99
+2026,NOR,McLaren,0,99
+2026,PIA,McLaren,0,99
+2026,ALO,Aston Martin,0,99
+2026,STR,Aston Martin,0,99
+2026,GAS,Alpine,0,99
+2026,COL,Alpine,0,99
+2026,ALB,Williams,0,99
+2026,SAI,Williams,0,99
+2026,LAW,Racing Bulls,0,99
+2026,LIN,Racing Bulls,0,99
+2026,HUL,Audi,0,99
+2026,BOR,Audi,0,99
+2026,OCO,Haas F1 Team,0,99
+2026,BEA,Haas F1 Team,0,99
+2026,PER,Cadillac,0,99
+2026,BOT,Cadillac,0,99
